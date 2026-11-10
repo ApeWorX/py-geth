@@ -58,6 +58,8 @@ V1_17_5 = "v1.17.5"
 V1_17_6 = "v1.17.6"
 V1_17_7 = "v1.17.7"
 V1_17_8 = "v1.17.8"
+V1_17_9 = "v1.17.9"
+V1_17_10 = "v1.17.10"
 
 
 LINUX = "linux"
@@ -467,6 +469,8 @@ install_v1_17_5 = functools.partial(install_from_source_code_release, V1_17_5)
 install_v1_17_6 = functools.partial(install_from_source_code_release, V1_17_6)
 install_v1_17_7 = functools.partial(install_from_source_code_release, V1_17_7)
 install_v1_17_8 = functools.partial(install_from_source_code_release, V1_17_8)
+install_v1_17_9 = functools.partial(install_from_source_code_release, V1_17_9)
+install_v1_17_10 = functools.partial(install_from_source_code_release, V1_17_10)
 
 INSTALL_FUNCTIONS = {
     LINUX: {
@@ -489,6 +493,8 @@ INSTALL_FUNCTIONS = {
         V1_17_6: install_v1_17_6,
         V1_17_7: install_v1_17_7,
         V1_17_8: install_v1_17_8,
+        V1_17_9: install_v1_17_9,
+        V1_17_10: install_v1_17_10,
     },
     OSX: {
         V1_16_0: install_v1_16_0,
@@ -510,6 +516,8 @@ INSTALL_FUNCTIONS = {
         V1_17_6: install_v1_17_6,
         V1_17_7: install_v1_17_7,
         V1_17_8: install_v1_17_8,
+        V1_17_9: install_v1_17_9,
+        V1_17_10: install_v1_17_10,
     },
     WINDOWS: {
         V1_16_0: install_v1_16_0,
@@ -531,6 +539,8 @@ INSTALL_FUNCTIONS = {
         V1_17_6: install_v1_17_6,
         V1_17_7: install_v1_17_7,
         V1_17_8: install_v1_17_8,
+        V1_17_9: install_v1_17_9,
+        V1_17_10: install_v1_17_10,
     },
 }
 

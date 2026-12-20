@@ -18,9 +18,9 @@ from geth.utils.validation import (
     validate_geth_kwargs,
 )
 
-from .chains import (
+from .chain import (
     is_live_chain,
-    is_testnet_chain,
+    is_sepolia_chain,
 )
 from .utils.filesystem import (
     remove_dir_if_exists,
@@ -44,12 +44,12 @@ def soft_reset_chain(
             "To reset the live chain you must call this function with `allow_live=True`"
         )
 
-    if not allow_testnet and is_testnet_chain(data_dir):
+    if not allow_testnet and is_sepolia_chain(data_dir):
         raise PyGethValueError(
             "To reset the testnet chain you must call this function with `allow_testnet=True`"  # noqa: E501
         )
 
-    suffix_args = geth_kwargs.pop("suffix_args") or []
+    suffix_args = list(geth_kwargs.pop("suffix_args", None) or ())
     suffix_args.extend(("removedb",))
     geth_kwargs.update({"suffix_args": suffix_args})
 
@@ -72,7 +72,7 @@ def hard_reset_chain(
             "To reset the live chain you must call this function with `allow_live=True`"
         )
 
-    if not allow_testnet and is_testnet_chain(data_dir):
+    if not allow_testnet and is_sepolia_chain(data_dir):
         raise PyGethValueError(
             "To reset the testnet chain you must call this function with `allow_testnet=True`"  # noqa: E501
         )

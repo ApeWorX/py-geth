@@ -78,7 +78,7 @@ False
 >>> geth.is_stopped
 True
 >>> geth.version
-"1.17.2-stable"
+"1.17.12-stable"
 ```
 
 When testing it can be nice to see the logging output produced by the `geth`
@@ -121,19 +121,19 @@ the current list of supported versions.
 Installation can be done via the command line:
 
 ```bash
-$ python -m geth.install v1.17.2
+$ python -m geth.install v1.17.12
 ```
 
 Or from python using the `install_geth` function.
 
 ```python
 >>> from geth import install_geth
->>> install_geth('v1.17.2')
+>>> install_geth('v1.17.12')
 ```
 
 The installed binary can be found in the `$HOME/.py-geth` directory, under your
-home directory. The `v1.17.2` binary would be located at
-`$HOME/.py-geth/geth-v1.17.2/bin/geth`.
+home directory. The `v1.17.12` binary would be located at
+`$HOME/.py-geth/geth-v1.17.12/bin/geth`.
 
 The test suite includes a real source-installation test that clones and builds
 geth in a pytest temporary directory:
@@ -221,14 +221,14 @@ the version for the one you wish to add support for. Note that the `v` in the ve
 optional.
 
 ```shell
-$ python update_geth.py v1_16_0
+$ python update_geth.py v1.17.12
 ```
 
 To introduce support for more than one version, pass in the versions in increasing order,
 ending with the latest version.
 
 ```shell
-$ python update_geth.py v1_16_1 v1_16_2 v1_16_3
+$ python update_geth.py v1.17.11 v1.17.12
 ```
 
 Always review your changes before committing as something may cause this existing pattern to change at some point.
